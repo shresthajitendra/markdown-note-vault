@@ -1,0 +1,20 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*\$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local notes vault (keep sample_notes/ or examples if you add any)
+vault/
+notes/
